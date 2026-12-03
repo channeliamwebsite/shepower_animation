@@ -1,0 +1,8 @@
+{
+  "name": "She Power Summit 2027",
+  "description": "Her World. Her Way. Her Power. An international women's leadership and entrepreneurship summit by Channeliam celebrating ambition, innovation, and transformation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
